@@ -8,19 +8,30 @@ where <username> is your current username
 
 and the run command is called "debug-app-run" to be easily identified in the HWI apps list.
 
-[options] can be:
-'-n' or '--network-id'
+### options
+The options are:
+
+#### Network ID
+```-n``` or ```--network-id```
+
 This specifies the network ID to use in running the app
 
-'-t' or  '--timeout'
+#### Timeout
+```-t``` or  ```--timeout```
+
 This specifies how log to sleep for. 
-The default value is 5
+Its default value is 5
 
-[flags] can be:
+### flags
+The flags are:
 
-'--fail or 'fail'
+#### Fail
+```--fail``` or ```fail```
+
 If specified, it let the app fail to see, in order to see the reaction of HWI UI in case of it
 
-'--heavy-load' or 'heavy_load'
+#### Heavy load
+```--heavy-load``` or ```heavy_load```
+
 If specified, it let the app spawning N heavy load processes on the host machine, where N is the number of exposed processor to the python machine, in order to see the reaction of HWI UI and of the orchestrator to the sudden and prolonged heavy load on the machine itself.
 
