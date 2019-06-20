@@ -22,5 +22,5 @@ The default value is 5
 If specified, it let the app fail to see, in order to see the reaction of HWI UI in case of it
 
 '--heavy-load' or 'heavy_load'
-If specified, it let the app run N heavy load processes on the host machine, where N is the number of exposed processor to the python machine, in order to see the reaction of HWI UI and of the orchestrator to the sudden and prolonged heavy load on the machine itself.
+If specified, it let the app spawning N heavy load processes on the host machine, where N is the number of exposed processor to the python machine, in order to see the reaction of HWI UI and of the orchestrator to the sudden and prolonged heavy load on the machine itself.
 
