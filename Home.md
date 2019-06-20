@@ -7,3 +7,5 @@ To let the debug-app work
 [2. Push Image to AWS](Push-Image-to-AWS)
 
 [3. Pull Image from AWS](Pull-Image-from-AWS)
+
+[4. Register the App](Register-the-app-inside-your-local-.hydra-apps-folder)
