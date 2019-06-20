@@ -10,4 +10,4 @@ To let the debug-app work
 
 [4. Register the App](Register-the-app-inside-your-local-.hydra-apps-folder)
 
-[5. Execute the runcommand](Execute-the-run-command)
+[5. Execute the run command](Execute-the-run-command)
