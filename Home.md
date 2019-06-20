@@ -9,3 +9,5 @@ To let the debug-app work
 [3. Pull Image from AWS](Pull-Image-from-AWS)
 
 [4. Register the App](Register-the-app-inside-your-local-.hydra-apps-folder)
+
+[5. Execute the runcommand](Execute-the-run-command)
