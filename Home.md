@@ -1,4 +1,4 @@
-Deployment the app docker image
+# Deployment the app docker image
 
 [1. Create a Docker image](create-docker-image)
 
