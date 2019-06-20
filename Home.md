@@ -1,4 +1,6 @@
-# Deployment the app docker image
+# Deploying the app docker image
+
+To let the debug-app work 
 
 [1. Create a Docker image](create-docker-image)
 
