@@ -6,3 +6,5 @@ docker run -t -v  /home/<username>/.hydra/:/root/.hydra 560078195495.dkr.ecr.eu-
 ```
 
 where <username> is your current username
+
+This command registers the app inside your local .hydra apps folder
