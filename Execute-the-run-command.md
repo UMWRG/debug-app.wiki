@@ -4,8 +4,9 @@
 ```
 docker run -t -v  /home/<username>/.hydra/:/root/.hydra 560078195495.dkr.ecr.eu-west-1.amazonaws.com/hydra-debug hydra-debug debug-app-run [options] [flags]
 ```
-
 where <username> is your current username
+
+and the run command is called "debug-app-run" to be easily identified in the HWI apps list.
 
 [options] can be:
 '-n' or '--network-id'
