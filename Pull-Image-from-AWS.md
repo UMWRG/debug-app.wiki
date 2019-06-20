@@ -15,7 +15,13 @@ to be considered successfully
 docker pull 560078195495.dkr.ecr.eu-west-1.amazonaws.com/hydra-debug
 ```
 
-## Run the Register command
+The output should be something like
 ```
-docker run -t -v  /home/stephen/.hydra/:/root/.hydra 560078195495.dkr.ecr.eu-west-1.amazonaws.com/hydra-debug hydra-debug register 560078195495.dkr.ecr.eu-west-1.amazonaws.com/hydra-debug
+Using default tag: latest
+latest: Pulling from hydra-debug
+Digest: sha256:45c2b22541ab4e139e932406b4c0e5e89142ac4fa66cf9287ddffb6a2f074c56
+Status: Image is up to date for 560078195495.dkr.ecr.eu-west-1.amazonaws.com/hydra-debug:latest
 ```
+
+
+Now the image has been pulled from the registry and can be used in your system
